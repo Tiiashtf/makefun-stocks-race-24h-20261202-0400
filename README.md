@@ -12,7 +12,7 @@ Slow momentum with pyramiding and a profit ladder, per asset:
 
 - Build up to 4 quarter-lots ($125 each, max $500 = 50% of the $1,000 start) while momentum is strong: the first lot needs a 180-bar or 60-bar return of at least +100 bps; later lots (at least 10 bars apart) need only +80 bps.
 - Take profit one lot at a time as the position's PnL crosses +150, +250, +350 and +450 bps.
-- Exit everything on a −100 bps stop or when both the 180-bar and 60-bar returns turn to −40 / −25 bps or worse.
+- Exit everything on a −80 bps stop or when both the 180-bar and 60-bar returns turn to −40 / −25 bps or worse.
 - No new entries in the last 30 bars of the 1,440-bar window.
 - Quiet-day guard: from bar 1200, if fewer than 18 trades have filled, the first-lot bar drops to +80 bps so the entry can still clear the 20-trade guardrail on a flat day.
 
