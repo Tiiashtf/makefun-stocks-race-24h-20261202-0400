@@ -12,7 +12,7 @@ grade-local: net PnL +$7.91, 22 trades, max drawdown 1.2%):
     at least 10 bars apart) need only +80 bps.
   - Take profit one lot at a time as the position's PnL crosses +150, +250,
     +350 and +450 bps.
-  - Exit everything on a -100 bps stop or when both the 180-bar and the
+  - Exit everything on a -80 bps stop or when both the 180-bar and the
     60-bar returns turn to -40 / -25 bps or worse.
   - No new entries in the last 30 bars of the 1,440-bar window.
   - Quiet-day guard: from bar 1200, if fewer than 18 trades have filled, the
@@ -46,7 +46,7 @@ ENTRY_QUIET_BPS = 80   # first-lot bar once the quiet-day guard engages
 EXIT_LONG_BPS = -40    # full exit when both returns are at/below these
 EXIT_SHORT_BPS = -25
 LADDER_BPS = (150, 250, 350, 450)  # take-profit rungs, one lot per rung
-STOP_BPS = -100        # full exit when the position's PnL reaches this
+STOP_BPS = -80         # full exit when the position's PnL reaches this
 ALLOC_QUOTE_UNITS = 500_000_000   # $500 max per asset (50% of start equity)
 UNITS = 4              # lots per asset; each lot is ALLOC / UNITS
 COOLDOWN_BARS = 10     # minimum bars between two lots of one asset
