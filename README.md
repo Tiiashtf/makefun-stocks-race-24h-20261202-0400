@@ -20,7 +20,7 @@ A full-size round trip pays ~42 bps (10 bps fee + 5 bps slippage + impact each w
 
 ## Local result (kit `grade-local`, dev window)
 
-- Net PnL **+$7.91** after every fee (dev gate: > $0) — passes
+- Net PnL **+$8.30** after every fee (dev gate: > $0) — passes
 - 22 trades (guardrail: ≥ 20), max drawdown 1.2%, 0 rejected orders
 
 ## Files
